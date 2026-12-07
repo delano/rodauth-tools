@@ -312,7 +312,7 @@ GEM
     uri (1.1.2)
     useragent (0.16.11)
     warning (1.6.0)
-    webauthn (3.5.1)
+    webauthn (3.5.2)
       android_key_attestation (~> 0.3.0)
       bindata (~> 2.4)
       cbor (~> 0.6.2.2)
