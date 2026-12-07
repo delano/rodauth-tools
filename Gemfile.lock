@@ -285,7 +285,7 @@ GEM
     sqlite3 (2.10.2-arm64-darwin)
     sqlite3 (2.10.2-x86_64-linux-gnu)
     thor (1.5.0)
-    tilt (2.9.0)
+    tilt (2.10.0)
     timeout (0.6.1)
     tpm-key_attestation (0.14.2)
       bindata (~> 2.4)
@@ -351,7 +351,7 @@ DEPENDENCIES
   rubocop-rspec
   sequel-activerecord_connection (~> 2.0)
   sqlite3 (~> 2.10)
-  tilt (~> 2.9)
+  tilt (~> 2.10)
   tryouts (~> 3.0)
   warning
   webauthn
