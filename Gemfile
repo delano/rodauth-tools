@@ -21,7 +21,7 @@ end
 group :test do
   gem 'bcrypt', '~> 3.1'
   gem 'capybara'
-  gem 'jwt', '~> 3.4'
+  gem 'jwt', '~> 3.5'
   gem 'rack-test', '~> 2.3'
   gem 'rails', '>= 6.0'
   gem 'rotp'
